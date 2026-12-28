@@ -4,11 +4,11 @@
         "en": "vinding machine"
     },
     "description": {
-        "ar": "مكينة منتجات تفاعلية: تضغط العميلة على المنتج فينزل لها، وتضيفه للسلة من مكانها.",
-        "en": "An interactive product machine: tap a product, it drops down, and it goes to the cart."
+        "ar": null,
+        "en": null
     },
     "author_email": "therglow25@gmail.com",
-    "support_url": "",
+    "support_url": "https://wa.me/966501015585",
     "repository": "https://github.com/therglow25-create/tw-vinding-machine",
     "components": [
         {
